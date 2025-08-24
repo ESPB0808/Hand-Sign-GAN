@@ -1,0 +1,1 @@
+untuk model yang bisa dicoba merupakan hasil training dari asl.py
